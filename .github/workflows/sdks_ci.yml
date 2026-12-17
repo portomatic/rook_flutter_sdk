@@ -147,7 +147,7 @@ jobs:
 
   rook_sdk_apple_health_build:
     needs: [ rook_sdk_apple_health_test ]
-    runs-on: macos-latest
+    runs-on: xcode-27
     steps:
       - name: Get the code
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
@@ -270,7 +270,7 @@ jobs:
 
   rook_sdk_health_connect_build:
     needs: [ rook_sdk_health_connect_test ]
-    runs-on: macos-latest
+    runs-on: xcode-27
     steps:
       - name: Get the code
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
@@ -399,7 +399,7 @@ jobs:
 
   rook_sdk_samsung_health_build:
     needs: [ rook_sdk_samsung_health_test ]
-    runs-on: macos-latest
+    runs-on: xcode-27
     steps:
       - name: Get the code
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
