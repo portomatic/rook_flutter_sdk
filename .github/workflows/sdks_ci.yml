@@ -7,7 +7,7 @@ on:
 
 jobs:
   rook_sdk_core_format:
-    runs-on: ubuntu-latest
+    runs-on: "t5host-eea420f5a48ada21244e-parked"
     steps:
       - name: Get the code
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
@@ -27,7 +27,7 @@ jobs:
 
   rook_sdk_core_analyze:
     needs: [ rook_sdk_core_format ]
-    runs-on: ubuntu-latest
+    runs-on: "t5host-eea420f5a48ada21244e-parked"
     steps:
       - name: Get the code
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
@@ -47,7 +47,7 @@ jobs:
 
   rook_sdk_core_pana:
     needs: [ rook_sdk_core_analyze ]
-    runs-on: ubuntu-latest
+    runs-on: "t5host-eea420f5a48ada21244e-parked"
     steps:
       - name: Get the code
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
@@ -78,7 +78,7 @@ jobs:
           path: reports/pana.txt
 
   rook_sdk_apple_health_format:
-    runs-on: ubuntu-latest
+    runs-on: "t5host-eea420f5a48ada21244e-1"
     steps:
       - name: Get the code
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
@@ -98,7 +98,7 @@ jobs:
 
   rook_sdk_apple_health_analyze:
     needs: [ rook_sdk_apple_health_format ]
-    runs-on: ubuntu-latest
+    runs-on: "t5host-eea420f5a48ada21244e-2"
     steps:
       - name: Get the code
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
@@ -118,7 +118,7 @@ jobs:
 
   rook_sdk_apple_health_test:
     needs: [ rook_sdk_apple_health_analyze ]
-    runs-on: ubuntu-latest
+    runs-on: "t5host-eea420f5a48ada21244e-3"
     steps:
       - name: Get the code
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
@@ -147,7 +147,7 @@ jobs:
 
   rook_sdk_apple_health_build:
     needs: [ rook_sdk_apple_health_test ]
-    runs-on: macos-latest
+    runs-on: "t5host-eea420f5a48ada21244e-0"
     steps:
       - name: Get the code
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
@@ -170,7 +170,7 @@ jobs:
 
   rook_sdk_apple_health_pana:
     needs: [ rook_sdk_apple_health_analyze ]
-    runs-on: ubuntu-latest
+    runs-on: "t5host-eea420f5a48ada21244e-parked"
     steps:
       - name: Get the code
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
@@ -201,7 +201,7 @@ jobs:
           path: reports/pana.txt
 
   rook_sdk_health_connect_format:
-    runs-on: ubuntu-latest
+    runs-on: "t5host-eea420f5a48ada21244e-parked"
     steps:
       - name: Get the code
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
@@ -221,7 +221,7 @@ jobs:
 
   rook_sdk_health_connect_analyze:
     needs: [ rook_sdk_health_connect_format ]
-    runs-on: ubuntu-latest
+    runs-on: "t5host-eea420f5a48ada21244e-parked"
     steps:
       - name: Get the code
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
@@ -241,7 +241,7 @@ jobs:
 
   rook_sdk_health_connect_test:
     needs: [ rook_sdk_health_connect_analyze ]
-    runs-on: ubuntu-latest
+    runs-on: "t5host-eea420f5a48ada21244e-parked"
     steps:
       - name: Get the code
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
@@ -270,7 +270,7 @@ jobs:
 
   rook_sdk_health_connect_build:
     needs: [ rook_sdk_health_connect_test ]
-    runs-on: macos-latest
+    runs-on: "t5host-eea420f5a48ada21244e-parked"
     steps:
       - name: Get the code
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
@@ -299,7 +299,7 @@ jobs:
 
   rook_sdk_health_connect_pana:
     needs: [ rook_sdk_health_connect_analyze ]
-    runs-on: ubuntu-latest
+    runs-on: "t5host-eea420f5a48ada21244e-parked"
     steps:
       - name: Get the code
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
@@ -330,7 +330,7 @@ jobs:
           path: reports/pana.txt
 
   rook_sdk_samsung_health_format:
-    runs-on: ubuntu-latest
+    runs-on: "t5host-eea420f5a48ada21244e-parked"
     steps:
       - name: Get the code
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
@@ -350,7 +350,7 @@ jobs:
 
   rook_sdk_samsung_health_analyze:
     needs: [ rook_sdk_samsung_health_format ]
-    runs-on: ubuntu-latest
+    runs-on: "t5host-eea420f5a48ada21244e-parked"
     steps:
       - name: Get the code
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
@@ -370,7 +370,7 @@ jobs:
 
   rook_sdk_samsung_health_test:
     needs: [ rook_sdk_samsung_health_analyze ]
-    runs-on: ubuntu-latest
+    runs-on: "t5host-eea420f5a48ada21244e-parked"
     steps:
       - name: Get the code
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
@@ -399,7 +399,7 @@ jobs:
 
   rook_sdk_samsung_health_build:
     needs: [ rook_sdk_samsung_health_test ]
-    runs-on: macos-latest
+    runs-on: "t5host-eea420f5a48ada21244e-parked"
     steps:
       - name: Get the code
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
@@ -428,7 +428,7 @@ jobs:
 
   rook_sdk_samsung_health_pana:
     needs: [ rook_sdk_samsung_health_analyze ]
-    runs-on: ubuntu-latest
+    runs-on: "t5host-eea420f5a48ada21244e-parked"
     steps:
       - name: Get the code
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
